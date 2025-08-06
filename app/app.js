@@ -1,11 +1,11 @@
 alert("hi welcome to the score average calculator please enter your subjects score");
-let subject1 = prompt();
+let subject1 = Number(prompt());
 
-let subject2 = prompt();
+let subject2 = Number(prompt());
 
-let subject3 = prompt();
+let subject3 = Number(prompt());
 
-let subject4 = prompt();
+let subject4 = Number(prompt());
 
 function avgScore(a , b, c , d){
     let result = (a + b + c + d) / 4;
